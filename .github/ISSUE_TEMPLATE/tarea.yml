@@ -1,0 +1,32 @@
+name: Tarea
+description: Una tarea del proyecto, con lo que hay que hacer y cuándo está hecha
+title: "(tu nombre)"
+type: Task
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pon tu nombre al final del título: el repositorio es compartido.
+  - type: textarea
+    id: que
+    attributes:
+      label: ¿Qué hay que hacer?
+      description: Una o dos frases. Si necesita más, seguramente son varias tareas.
+    validations:
+      required: true
+  - type: textarea
+    id: hecha
+    attributes:
+      label: ¿Cuándo está hecha?
+      description: Cómo se comprueba que está terminada.
+      placeholder: "- La receta está en recetas/\n- Tiene ingredientes y pasos"
+  - type: dropdown
+    id: tamano
+    attributes:
+      label: Tamaño
+      options:
+        - Pequeña (menos de 1 hora)
+        - Media (1 a 3 horas)
+        - Grande (más de 3 horas, mejor trocearla)
+    validations:
+      required: true
