@@ -1,0 +1,12 @@
+# Lo genera Maven al compilar
+target/
+
+# Ficheros de cada IDE: el proyecto es el pom.xml
+.classpath
+.project
+.settings/
+.factorypath
+nbproject/
+nbactions.xml
+.idea/
+*.iml
