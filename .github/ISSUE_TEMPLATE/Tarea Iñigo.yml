@@ -1,0 +1,33 @@
+
+name: Tarea Iñigo
+description: Una tarea de prueba para probar
+title: "(tu nombre)"
+type: Task
+body:
+  - type: markdown
+    attributes:
+      value: |
+        valor de prueba
+  - type: textarea
+    id: que
+    attributes:
+      label: ¿Qué vas a hacer?
+      description: Una o dos frases. Si necesita más, seguramente son varias tareas.
+    validations:
+      required: true
+  - type: textarea
+    id: hecha
+    attributes:
+      label: ¿omo sabremos que esta acabada??
+      description: Cómo se comprueba que está terminada.
+      placeholder: "- La receta está en recetas/\n- Tiene ingredientes y pasos"
+  - type: dropdown
+    id: tamano
+    attributes:
+      label: Dificultad
+      options:
+        - Dificil (menos de 1 hora)
+        - Media (1 a 3 horas)
+        - Dificil (más de 3 horas, mejor trocearla)
+    validations:
+      required: true
