@@ -1,1 +1,1 @@
-Receta de Iñigo
+Receta de Edu
